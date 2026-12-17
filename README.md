@@ -1,8 +1,7 @@
 # 3-3-Gaussian-Elimination-Solver-MASM-x86-
 3x3 Gaussian Elimination Solver using MASM x86 Assembly and Irvine32
 
-# 3x3 Gaussian Elimination Solver
-A COAL semester project developed using MASM x86
+
 Assembly Language and the Irvine32 library.
 
 ## Features
